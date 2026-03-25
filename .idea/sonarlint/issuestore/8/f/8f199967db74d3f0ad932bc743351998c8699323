@@ -1,0 +1,14 @@
+
+”	java:S135-"YReduce the total number of break and continue statements in this loop to use at most one.(É›‘J$3fafe11d-9af0-41df-958d-c877577badb8
+
+java:S1104í"PMake time a static final constant or non-public and provide accessors if needed.(­‚©«J$1b61451b-13e5-490b-b85b-07c9b0e5cc1d
+›
+java:S1104ò"YMake processFaults a static final constant or non-public and provide accessors if needed.(ò§Ï…øÿÿÿÿJ$1e4e8abf-1c0a-4fcd-83f2-e77ea50379da
+“
+java:S1104÷"QMake loads a static final constant or non-public and provide accessors if needed.(—ú÷ùÿÿÿÿJ$bba6e679-3461-4f41-9c31-7f43c2f61d67
+’
+java:S1104ü"UMake evictions a static final constant or non-public and provide accessors if needed.(°¶úJ$b1d973ee-d35e-4395-9dfa-baec3f13f0bc
+œ
+java:S1104"ZMake memoryAccesses a static final constant or non-public and provide accessors if needed.(è®éşÿÿÿÿJ$e37baa2a-9a3c-42c2-952f-df2c33e3fb80
+“
+java:S3776"RRefactor this method to reduce its Cognitive Complexity from 26 to the 15 allowed.(«å™ßşÿÿÿÿJ$471a89df-974a-418d-8ce8-73eba1bcff8b

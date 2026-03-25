@@ -8,6 +8,9 @@ public class Process {
     public final int pagesRequired;
     public final List<Page> pages = new ArrayList<>();
 
+    /**
+     * remainingOps - параметр, который обозначает, сколько операций осталось процессу до завершения
+     */
     public int remainingOps;
     public long blockedUntil;
     public long firstCpuTime = -1;

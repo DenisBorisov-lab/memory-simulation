@@ -17,7 +17,7 @@ public class Main {
         long totalOps = 1_000_000; // всего обращений к памяти
         long seed = 42;            // seed для воспроизводимости
 
-        validateNumberOfProcesses(mPages);
+        validateNumberOfProcesses(kProcs);
         List<Process> base = generateProcesses(kProcs, seed);
 
         System.out.println("m=" + mPages + " pages, k=" + kProcs + " processes");

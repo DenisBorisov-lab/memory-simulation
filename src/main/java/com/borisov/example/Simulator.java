@@ -25,20 +25,15 @@ public class Simulator {
     public Stats runFCFS(long totalOps) {
         if (processes.isEmpty()) throw new IllegalArgumentException("No processes");
 
-        // FCFS ready queue
         Deque<Process> ready = new ArrayDeque<>(processes);
-
-        // blocked list: процесс -> время, когда снова станет готов
         List<Process> blocked = new ArrayList<>();
-
         Stats stats = new Stats();
 
         Map<Integer, int[]> hot = buildHotPages(processes);
 
-        // параметры "задержек"
-        final int ioBlockChancePercent = 12; // шанс "уйти в I/O" после обращения
-        final int ioMinDelay = 3;            // минимальная задержка (в тиках)
-        final int ioMaxDelay = 12;           // максимальная задержка
+        final int ioBlockChancePercent = 12;
+        final int ioMinDelay = 3;
+        final int ioMaxDelay = 12;
 
         for (Process p : processes) {
             if (p.remainingOps <= 0) p.remainingOps = 200;
@@ -58,7 +53,6 @@ public class Simulator {
                 stats.time = Math.max(stats.time, next);
                 continue;
             }
-
 
             Process process = ready.pollFirst();
 
